@@ -97,6 +97,8 @@ Based on the analysis, this project reveals:
 ### `WORKSHOP.pbit`
 - Power BI template for additional analysis and reporting
 - Can be used for interactive dashboards
+  <img width="1291" height="721" alt="image" src="https://github.com/user-attachments/assets/3a3f88fa-738a-4d07-82fd-ff9a69bfa99a" />
+
 
 ## Data Quality Notes
 - Some students have inconsistent course name entries
@@ -126,7 +128,7 @@ To contribute to this project:
 4. Submit a pull request
 
 ## License
-This project is for educational purposes as part of the Arun Workshop analysis.
+This project is for educational purposes as part of the student Workshop analysis.
 
 ---
 *Last updated: August 31, 2025*
